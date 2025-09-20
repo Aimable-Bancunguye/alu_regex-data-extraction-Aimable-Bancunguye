@@ -1,0 +1,16 @@
+/* filepath: /Users/bancunguyeaimable/alu_regex-data-extraction-Aimable-Bancunguye/styles.css */
+body {
+  font-family: Arial, sans-serif;
+  background-color: #f5f5f5;
+  margin: 20px;
+}
+h1 {
+  color: #2c3e50;
+}
+.result {
+  background: #fff;
+  border: 1px solid #ddd;
+  padding: 10px;
+  margin-bottom: 10px;
+  border-radius: 5px;
+}
